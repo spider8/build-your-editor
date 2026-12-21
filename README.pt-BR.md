@@ -21,7 +21,7 @@ Cada peça é testada contra o que o Vim de verdade faz, e o editor pronto é um
   <img src="https://img.shields.io/badge/conferido%20com-Vim%209.1-019733?logo=vim&logoColor=white" alt="Conferido com o Vim 9.1">
 </p>
 
-Parte do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), nove cursos práticos num app de macOS.
+Parte do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), dez cursos práticos num app de macOS.
 
 ![O Editor de bolso rodando com as peças do aluno, com o modo, o registrador sem nome, a piece table, o desfazer e as últimas teclas no painel ao lado](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/editor.png)
 
@@ -143,11 +143,11 @@ roda os testes de um checkpoint contra a solução e o código inicial. O `wrong
 - [`Resources/editor/js`](https://github.com/spider8/learn-things/tree/main/Resources/editor/js): `kernel.ts` (as posições, o documento, a linha de comando e o laço que leva cada tecla às peças), `pieces.ts` (as 16 peças de referência), `vimcases.ts` (os resultados gravados do Vim) e `testkit.ts`.
 - [`Resources/editor/web`](https://github.com/spider8/learn-things/tree/main/Resources/editor/web): a página, o CSS e o `page.ts`, que lê o teclado e pinta.
 - [`tools/editor/content`](https://github.com/spider8/learn-things/tree/main/tools/editor/content): onde os checkpoints e os capítulos são escritos, com os dois idiomas lado a lado; o `split.mjs` gera `Resources/editor/en` e `pt`.
-- [`Sources/EditorCore`](https://github.com/spider8/learn-things/tree/main/Sources/EditorCore) monta a página com as peças do aluno e carrega o desafio final; [`Sources/EditorUI`](https://github.com/spider8/learn-things/tree/main/Sources/EditorUI) tem a Visão geral, o Editor de bolso e o painel dele. As telas dos checkpoints e o executor vêm do [`PieceCore`](https://github.com/spider8/learn-things/tree/main/Sources/PieceCore) e do [`PieceUI`](https://github.com/spider8/learn-things/tree/main/Sources/PieceUI), que o TCP, o Banco de dados e o Navegador também usam.
+- [`Sources/EditorCore`](https://github.com/spider8/learn-things/tree/main/Sources/EditorCore) monta a página com as peças do aluno e carrega o desafio final; [`Sources/EditorUI`](https://github.com/spider8/learn-things/tree/main/Sources/EditorUI) tem a Visão geral, o Editor de bolso e o painel dele. As telas dos checkpoints e o executor vêm do [`PieceCore`](https://github.com/spider8/learn-things/tree/main/Sources/PieceCore) e do [`PieceUI`](https://github.com/spider8/learn-things/tree/main/Sources/PieceUI), que o TCP, o Banco de dados, o Navegador e a Projeção 3D também usam.
 
 ## Como usar
 
-Editor do zero é um dos nove cursos do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), um app nativo para macOS. Os cursos dividem a mesma janela e, com ela, o histórico de estudo, a busca em todos os cursos, os marcadores, as anotações e uma revisão diária dos exercícios e perguntas de SQL, Parsers, Rust, Go e Shell. O curso e o código dele moram naquele repositório.
+Editor do zero é um dos dez cursos do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), um app nativo para macOS. Os cursos dividem a mesma janela e, com ela, o histórico de estudo, a busca em todos os cursos, os marcadores, as anotações e uma revisão diária dos exercícios e perguntas de SQL, Parsers, Rust, Go e Shell. O curso e o código dele moram naquele repositório.
 
 **Baixe** o app na [release mais recente](https://github.com/spider8/learn-things/releases/latest): macOS 26 ou mais novo, em Apple silicon. O app é assinado, mas não é notarizado pela Apple, então na primeira vez o macOS se recusa a abri-lo: abra **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**, que pede uma vez a senha de um administrador. As notas da release têm o passo a passo.
 
@@ -176,6 +176,7 @@ cd learn-things && ./build.sh run -route editor
 | [Banco do zero](https://github.com/spider8/build-your-database/blob/main/README.pt-BR.md) | um banco relacional, das varints às B-trees, ao planner e ao log, em TypeScript, no formato de arquivo do SQLite |
 | **Editor do zero** (este) | um editor parecido com o Vim, do buffer de texto aos operadores, movimentos e objetos de texto, em TypeScript, conferido com o Vim |
 | [Navegador do zero](https://github.com/spider8/build-your-browser/blob/main/README.pt-BR.md) | um motor de navegador, do tokenizador de HTML à cascata, à quebra de linhas, à pintura e aos links, em TypeScript, conferido com o WebKit |
+| [Projeção 3D do zero](https://github.com/spider8/build-your-3d-projection/blob/main/README.pt-BR.md) | um pequeno motor 3D, de um ponto na tela à vista isométrica, às faces, à luz, à câmera, à perspectiva e ao recorte, em TypeScript, desenhado em SVG |
 
 ## Licença
 

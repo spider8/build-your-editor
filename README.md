@@ -21,7 +21,7 @@ Every piece is tested against what the real Vim does, and the finished editor is
   <img src="https://img.shields.io/badge/checked%20against-Vim%209.1-019733?logo=vim&logoColor=white" alt="Checked against Vim 9.1">
 </p>
 
-Part of [Learn Things](https://github.com/spider8/learn-things/blob/main/README.md), nine hands-on courses in one macOS app.
+Part of [Learn Things](https://github.com/spider8/learn-things/blob/main/README.md), ten hands-on courses in one macOS app.
 
 ![The Pocket Editor running on the student's own pieces, with the mode, the unnamed register, the piece table, undo and the last keys in the side panel](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/editor.png)
 
@@ -143,11 +143,11 @@ runs a checkpoint's tests against its solution and its starter code. `wrong.mjs`
 - [`Resources/editor/js`](https://github.com/spider8/learn-things/tree/main/Resources/editor/js): `kernel.ts` (positions, the document, the command line and the loop that takes each key to the pieces), `pieces.ts` (the 16 reference pieces), `vimcases.ts` (the recorded Vim results) and `testkit.ts`.
 - [`Resources/editor/web`](https://github.com/spider8/learn-things/tree/main/Resources/editor/web): the page, its CSS and `page.ts`, which reads the keyboard and paints.
 - [`tools/editor/content`](https://github.com/spider8/learn-things/tree/main/tools/editor/content): where the checkpoints and chapters are written, both languages side by side; `split.mjs` generates `Resources/editor/en` and `pt`.
-- [`Sources/EditorCore`](https://github.com/spider8/learn-things/tree/main/Sources/EditorCore) builds the page with the student's pieces and loads the final challenge; [`Sources/EditorUI`](https://github.com/spider8/learn-things/tree/main/Sources/EditorUI) has the Overview, the Pocket Editor and its panel. The checkpoint screens and the runner come from [`PieceCore`](https://github.com/spider8/learn-things/tree/main/Sources/PieceCore) and [`PieceUI`](https://github.com/spider8/learn-things/tree/main/Sources/PieceUI), shared with TCP, Database and Browser.
+- [`Sources/EditorCore`](https://github.com/spider8/learn-things/tree/main/Sources/EditorCore) builds the page with the student's pieces and loads the final challenge; [`Sources/EditorUI`](https://github.com/spider8/learn-things/tree/main/Sources/EditorUI) has the Overview, the Pocket Editor and its panel. The checkpoint screens and the runner come from [`PieceCore`](https://github.com/spider8/learn-things/tree/main/Sources/PieceCore) and [`PieceUI`](https://github.com/spider8/learn-things/tree/main/Sources/PieceUI), shared with TCP, Database, Browser and 3D Projection.
 
 ## Get it
 
-Build Your Editor is one of the nine courses of [Learn Things](https://github.com/spider8/learn-things), a native macOS app. The courses share one window, and with it the study history, search across every course, bookmarks and notes, and a daily review of the exercises and questions in SQL, Parsers, Rust, Go and Shell. The course and its code live in that repository.
+Build Your Editor is one of the ten courses of [Learn Things](https://github.com/spider8/learn-things), a native macOS app. The courses share one window, and with it the study history, search across every course, bookmarks and notes, and a daily review of the exercises and questions in SQL, Parsers, Rust, Go and Shell. The course and its code live in that repository.
 
 **Download** the app from the [latest release](https://github.com/spider8/learn-things/releases/latest): macOS 26 or later, on Apple silicon. The app is signed but not notarized by Apple, so the first time macOS refuses to open it: open **System Settings › Privacy & Security** and click **Open Anyway**, which asks for an administrator's password once. The release notes have the steps.
 
@@ -176,6 +176,7 @@ cd learn-things && ./build.sh run -route editor
 | [Build Your Database](https://github.com/spider8/build-your-database) | a relational database, from varints to B-trees, a query planner and a write-ahead log, in TypeScript, in SQLite's file format |
 | **Build Your Editor** (this one) | a Vim-like text editor, from the text buffer to operators, motions and text objects, in TypeScript, checked against Vim |
 | [Build Your Browser](https://github.com/spider8/build-your-browser) | a browser engine, from the HTML tokenizer to the cascade, line breaking, painting and links, in TypeScript, checked against WebKit |
+| [Build Your 3D Projection](https://github.com/spider8/build-your-3d-projection) | a small 3D engine, from a point on the panel to the isometric view, faces, light, a camera, perspective and clipping, in TypeScript, drawn as SVG |
 
 ## License
 
