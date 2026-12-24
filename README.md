@@ -27,10 +27,10 @@ Part of [Learn Things](https://github.com/spider8/learn-things/blob/main/README.
 
 ## What's inside
 
-- **16 checkpoints in four parts**, with 124 tests and 68 hints. Each checkpoint is a piece of the editor, 29 functions and classes in all, that you write in TypeScript inside the app. The pieces you haven't written yet are the reference ones, so the editor works from the first minute and you can start with any piece.
+- **16 checkpoints in four parts**, with 130 tests and 70 hints. Each checkpoint is a piece of the editor, 29 functions and classes in all, that you write in TypeScript inside the app. The pieces you haven't written yet are the reference ones, so the editor works from the first minute and you can start with any piece.
 - **8 chapters**, two at the start of each part, that explain the why and the how before the code; seven of them end with something to try in the Pocket Editor.
 - **Pocket Editor:** the whole editor running on a web page inside the app, on the reference pieces or yours, with the text kept in an array of lines, a gap buffer or a piece table. The side panel shows what changes inside at each key.
-- **Checked against Vim:** the reference editor matches Vim 9.1 on 61,535 cases, every command of the course at every cursor position of 16 short texts. The tests carry 1,943 of those results, so you don't need Vim installed.
+- **Checked against Vim:** the reference editor matches Vim 9.1 on 66,223 cases, every command of the course at every cursor position of 17 short texts. The tests carry 2,080 of those results, so you don't need Vim installed.
 - **Final challenge:** six prediction questions in the Pocket Editor, from `2wcwblue<Esc>` to the dot.
 - **Export Page…** saves the editor, with the pieces it is running, as one HTML file that opens in any browser.
 - **English and Brazilian Portuguese:** chapters, statements, hints, the comments in the starter code and the test messages.
@@ -83,9 +83,9 @@ The command line (`:w`, `:q`, `:wq`, `:x`, `:q!`) and where the cursor lands aft
 
 ## Checkpoints
 
-Each checkpoint has the statement (in 10 of them with a list of what comes ready for the piece), hints that unlock one at a time, a TypeScript editor with your file, and the tests. **Test** (⌘↩) runs them. Every test is a list of steps, and when a step fails the panel shows the expected and actual values and the line of your file.
+Each checkpoint has the statement (in 10 of them with a list of what comes ready for the piece), hints that unlock one at a time, a TypeScript editor with your file and suggestions after a dot, and the tests. **Test** (⌘↩) runs them. Every test is a list of steps, and when a step fails the panel shows the expected and actual values and the line of your file.
 
-![The Gap buffer checkpoint with every test passing and the gap drawn cell by cell, yours next to the reference](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/editor/gap.png)
+![The Gap buffer checkpoint with every test passing and the gap drawn cell by cell](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/editor/gap.png)
 
 Many steps come with a picture, yours next to the reference's: the gap buffer cell by cell, the piece table with its two texts and its pieces, or the editor screen with the cursor and the mode. **Try in lab** opens the Pocket Editor with your pieces in it.
 
@@ -98,7 +98,8 @@ In 15 of the 16 checkpoints, a test runs your piece in the whole editor against 
 The editor you are building, on a page of WebKit inside the app. Click it and type: Normal mode with a block cursor, Insert mode with a bar, the status line at the bottom. The page does not use `<textarea>` or `contenteditable`; it gets each `keydown` and only paints the lines that the `layoutScreen` piece returns.
 
 - **Reference / My pieces** swaps in every piece of yours that has passed all its tests, in the last version that passed: editing a piece never breaks the editor halfway, and the new code goes in once it passes again. If one of your files fails to load, a note above the editor names it and the page runs on the reference; if a piece throws on a key, the note shows the error.
-- **Buffer** switches between Lines, Gap buffer and Piece table in the middle of an edit.
+- **Buffer** switches between Lines, Gap buffer and Piece table in the middle of an edit, and keeps the undo.
+- The keyboard button lists the commands the editor understands. A Vim command it does not have, like the search with `/`, is read to its end, changes nothing in the text, and the status line says it is missing.
 - The side panel shows the mode, the pending command, the cursor and the wanted column, the unnamed register, the last operator range, the buffer from the inside (the gap with its free cells, or each piece with its source), how many changes can be undone and redone, what the dot repeats, and the last 40 keys. Clicking a key shows the screen right after it.
 - **Open Text File…** opens a copy of a UTF-8 file of up to 512 KB; `:w` saves the copy in the course, never the original.
 
@@ -117,8 +118,8 @@ The editor you are building, on a page of WebKit inside the app. Click it and ty
 `swift test` in learn-things checks, in English and in Portuguese, that:
 
 - each checkpoint's solution passes every test, and its starter code loads and fails on an expected value, not on an exception or a timeout;
-- 77 plausible wrong answers, at least 3 per checkpoint, each fail some test;
-- the reference editor matches the 1,943 recorded Vim cases with each of the three buffers;
+- 114 plausible wrong answers, at least 3 per checkpoint, each fail some test;
+- the reference editor matches the 2,080 recorded Vim cases with each of the three buffers;
 - an infinite loop in a piece times out only the tests that call it, and a student file that throws or never finishes while loading leaves the page on the reference;
 - every picture a test takes has a shape the screen can draw;
 - the final challenge's answers are what the reference editor does;

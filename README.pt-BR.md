@@ -27,10 +27,10 @@ Parte do [Learn Things](https://github.com/spider8/learn-things/blob/main/README
 
 ## O que tem dentro
 
-- **16 checkpoints em quatro partes**, com 124 testes e 68 dicas. Cada checkpoint é uma peça do editor, 29 funções e classes ao todo, que você escreve em TypeScript dentro do app. As peças que você ainda não escreveu são as de referência: o editor funciona desde o primeiro minuto, e dá para começar por qualquer peça.
+- **16 checkpoints em quatro partes**, com 130 testes e 70 dicas. Cada checkpoint é uma peça do editor, 29 funções e classes ao todo, que você escreve em TypeScript dentro do app. As peças que você ainda não escreveu são as de referência: o editor funciona desde o primeiro minuto, e dá para começar por qualquer peça.
 - **8 capítulos**, dois no começo de cada parte, que explicam o porquê e o como antes do código; sete deles terminam com algo para experimentar no Editor de bolso.
 - **Editor de bolso:** o editor inteiro rodando numa página da web dentro do app, com as peças de referência ou as suas, e o texto guardado num array de linhas, num gap buffer ou numa piece table. O painel ao lado mostra o que muda por dentro a cada tecla.
-- **Conferido com o Vim:** o editor de referência bate com o Vim 9.1 em 61.535 casos, cada comando do curso em cada posição do cursor em 16 textos curtos. Os testes levam 1.943 desses resultados gravados, e por isso você não precisa ter o Vim instalado.
+- **Conferido com o Vim:** o editor de referência bate com o Vim 9.1 em 66.223 casos, cada comando do curso em cada posição do cursor em 17 textos curtos. Os testes levam 2.080 desses resultados gravados, e por isso você não precisa ter o Vim instalado.
 - **Desafio final:** seis perguntas de previsão no Editor de bolso, do `2wcwazul<Esc>` ao ponto.
 - **Exportar página…** grava o editor, com as peças que ele está usando, num arquivo HTML só, que abre em qualquer navegador.
 - **Inglês e português do Brasil:** capítulos, enunciados, dicas, os comentários do código inicial e as mensagens dos testes.
@@ -83,9 +83,9 @@ A linha de comando (`:w`, `:q`, `:wq`, `:x`, `:q!`) e o lugar onde o cursor para
 
 ## Checkpoints
 
-Cada checkpoint tem o enunciado (em 10 deles, com a lista do que vem pronto para a peça), dicas que se abrem uma de cada vez, um editor de TypeScript com o seu arquivo e os testes. **Testar** (⌘↩) roda os testes. Cada teste é uma lista de passos, e quando um passo falha o painel mostra o valor esperado, o obtido e a linha do seu arquivo.
+Cada checkpoint tem o enunciado (em 10 deles, com a lista do que vem pronto para a peça), dicas que se abrem uma de cada vez, um editor de TypeScript com o seu arquivo e sugestões depois do ponto, e os testes. **Testar** (⌘↩) roda os testes. Cada teste é uma lista de passos, e quando um passo falha o painel mostra o valor esperado, o obtido e a linha do seu arquivo.
 
-![O checkpoint Gap buffer com todos os testes passando e o buraco desenhado célula por célula, na sua peça e na de referência](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/courses/editor/gap.png)
+![O checkpoint Gap buffer com todos os testes passando e o buraco desenhado célula por célula](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/courses/editor/gap.png)
 
 Muitos passos trazem uma figura, a sua ao lado da referência: o gap buffer célula por célula, a piece table com os dois textos e os pedaços, ou a tela do editor com o cursor e o modo. **Ver no laboratório** abre o Editor de bolso com as suas peças.
 
@@ -98,7 +98,8 @@ Em 15 dos 16 checkpoints, um teste roda a sua peça no editor inteiro contra os 
 O editor que você está construindo, numa página do WebKit dentro do app. Clique nele e digite: modo Normal com cursor de bloco, modo Inserção com uma barra, a linha de status embaixo. A página não usa `<textarea>` nem `contenteditable`; ela recebe cada `keydown` e só pinta as linhas que a peça `layoutScreen` devolve.
 
 - **Referência / Minhas peças** põe no lugar cada peça sua que passou em todos os testes, na última versão que passou: mexer numa peça nunca quebra o editor no meio do caminho, e o código novo entra quando passar de novo. Se um arquivo seu não carrega, um aviso acima do editor diz qual, e a página roda com a referência; se uma peça lança exceção numa tecla, o aviso mostra o erro.
-- **Buffer** troca entre Linhas, Gap buffer e Piece table no meio da edição.
+- **Buffer** troca entre Linhas, Gap buffer e Piece table no meio da edição, sem perder o desfazer.
+- O botão do teclado lista os comandos que o editor entende. Um comando do Vim que ele não tem, como a busca com `/`, é lido inteiro, não muda o texto e a linha de status diz que ele falta.
 - O painel ao lado mostra o modo, o comando pendente, o cursor e a coluna desejada, o registrador sem nome, o trecho do último operador, o buffer por dentro (o buraco com as células livres, ou cada pedaço com a origem), quantas mudanças dá para desfazer e refazer, o que o ponto repete e as últimas 40 teclas. Um clique numa tecla mostra a tela logo depois dela.
 - **Abrir arquivo de texto…** abre uma cópia de um arquivo UTF-8 de até 512 KB; o `:w` grava a cópia no curso, nunca o original.
 
@@ -117,8 +118,8 @@ O editor que você está construindo, numa página do WebKit dentro do app. Cliq
 O `swift test` do learn-things confere, em inglês e em português, que:
 
 - a solução de cada checkpoint passa em todos os testes, e o código inicial carrega e falha num valor esperado, não numa exceção nem por tempo;
-- 77 respostas erradas plausíveis, pelo menos 3 por checkpoint, falham em algum teste;
-- o editor de referência bate com os 1.943 casos gravados do Vim em cada uma das três estruturas;
+- 114 respostas erradas plausíveis, pelo menos 3 por checkpoint, falham em algum teste;
+- o editor de referência bate com os 2.080 casos gravados do Vim em cada uma das três estruturas;
 - um laço infinito numa peça estoura o prazo só nos testes que a chamam, e um arquivo do aluno que lança exceção ou não termina ao carregar deixa a página na referência;
 - toda figura que um teste tira tem uma forma que a tela sabe desenhar;
 - as respostas do desafio final são o que o editor de referência faz;
